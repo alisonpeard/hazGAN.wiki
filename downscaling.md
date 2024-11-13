@@ -1,5 +1,5 @@
 # Terminology
-> In weather and climate sciences, downscaling refers to an operation that infers high-resolution information from lower-resolution data. Confusingly, downsampling (upsampling) in machine learning refers to a reduction (increase) in the image resolution (Harris, 2023).
+> In weather and climate sciences, downscaling refers to an operation that infers high-resolution information from lower-resolution data. Confusingly, downsampling (upsampling) in machine learning refers to a reduction (increase) in the image resolution [(Harris, 2022)](https://doi.org/10.1029/2022MS003120).
 
 # Datasets
 * [Global Wind Atlas v3 (orography and bathymetry, 250m)](https://data.dtu.dk/articles/dataset/Global_Wind_Atlas_v3_orography_and_bathymetry_/14267861?file=27502202)
